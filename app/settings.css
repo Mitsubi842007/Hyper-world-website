@@ -1,372 +1,288 @@
-/* BASIC SETTINGS */
+/*font from my imported letter type*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+.archivo-black-regular {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*body of page*/
+body {
+    background-color: #DCD9D0;
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    height: auto;
+}
+
+/*important settings*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
+
 }
 
-body {
-    min-height: 100vh;
-    background-color: #101116;
-    color: #f1eef8;
-}
-
-/* SIDEBAR: fixed keeps the menu on the left side of the screen. */
+/*the sidebar settings*/
 .sidebar {
     position: fixed;
     top: 0;
     left: 0;
+    height: 100%;
     width: 240px;
-    height: 100vh;
-    padding: 20px 14px;
-    background-color: #15161d;
-    border-right: 1px solid #34303f;
-    z-index: 10;
-    display: flex;
-    flex-direction: column;
-    overflow-y: auto;
-    transition: width 0.3s;
+    background: #060709;
+    padding: 6px 14px;
+    transition: all 0.67s ease;
+    border-right: 5px solid #B800B5;
+    z-index: 1000;
+
 }
 
-/* Just like your old code: active means the sidebar is closed. */
 .sidebar.active {
     width: 78px;
+    border-right: 5px solid #FF00C8;
+
 }
 
+/*when side bar is closed (active) it then wont show the content inside the side bar settings*/
 .sidebar.active .logo-content,
-.sidebar.active .links_name,
-.sidebar.active .sidebar-bottom {
+.sidebar.active .links_name {
     display: none;
+    margin-left: -20px;
+
 }
 
-/* Menu button: using a button also lets you open it with the keyboard. */
-#btn {
-    position: absolute;
-    top: 20px;
-    right: 14px;
-    width: 44px;
-    height: 44px;
-    border: none;
-    border-radius: 8px;
-    background-color: transparent;
-    color: #c19cf4;
-    font-size: 30px;
-    cursor: pointer;
+.sidebar.active ul li input {
+    display: none;
+
 }
 
-.logo-content {
-    margin-top: 8px;
+/* Hide the social link image boxes smoothly when the sidebar is closed. */
+.sidebar.active .social-boxes {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.67s ease, visibility 0s linear 0.67s;
+    transform: translateX(-50%);
+
 }
 
-.logo {
+/* Add space between buttons when the sidebar is closed so they do not overlap. */
+.sidebar.active ul li {
+    margin-bottom: 2px;
+    position: relative;
+
+}
+
+/* Move the collapsed navigation icons below the hamburger button. */
+.sidebar.active ul {
+    margin-top: 110px;
+    transform: translateX(-40%);
+
+}
+
+.home_content {
+    position: relative;
+    left: 240px;
+    width: calc(100% - 240px);
+    min-height: 50px;
+    overflow-x: hidden;
+    transition: left 0.67s ease, width 0.67s ease;
+    background-color: #070809;
+
+}
+
+.sidebar.active~.home_content {
+    left: 78px;
+    width: calc(100% - 78px);
+}
+
+/*the logo letters settings*/
+.sidebar .logo-content .logo {
+    color: #B800B5;
     display: flex;
     align-items: center;
-    gap: 10px;
-    color: #c19cf4;
-}
-
-.logo i {
-    font-size: 30px;
-}
-
-.logo-name {
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.logo-name small {
-    display: block;
-    margin-top: 5px;
-    font-size: 10px;
-    letter-spacing: 2px;
-}
-
-/* MENU LINKS */
-/* you can put gaps if you want to change the distance from each button links. */
-.navList {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    margin-top: 45px;
-    list-style: none;
-}
-
-.sidebar.active .navList {
-    margin-top: 90px;
-}
-
-.navList li {
-    margin-bottom: 10px;
-}
-
-.navList a,
-.navList button {
-    display: flex;
-    align-items: center;
+    height: 50px;
     width: 100%;
-    min-height: 60px;
-    border: none;
-    border-radius: 10px;
-    background-color: transparent;
-    color: #c8c0d6;
-    font-size: 14px;
-    text-decoration: none;
-    text-align: left;
+    line-height: 1;
+
 }
 
-.navList i {
-    min-width: 48px;
-    font-size: 22px;
+
+.logo-content .logo i {
+    font-size: 30px;
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    line-height: 1;
+
+}
+
+.logo-content .logo .logo-name {
+    font-size: 30px;
+    font-weight: 100;
+    margin-left: 40px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    font-family: "Cherry Bomb One", system-ui;
+    margin-top: 15px;
+}
+
+/* MENU BUTTON SIZE: change font-size for the icon, and height/width for its button area. */
+.sidebar #btn {
+    color: #A300A0;
+    position: absolute;
+    left: 85%;
+    top: 14px;
+    font-size: 30px;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
+    line-height: 1;
+    transform: translateX(-50%);
+
 }
 
-.navList .selected,
-.navList a:hover {
-    background-color: #34283f;
-    color: #e1c7ff;
+/* When the sidebar is closed, center the menu button in the 78px sidebar. */
+.sidebar.active #btn {
+    left: 40%;
+    bottom: 20px;
+
 }
 
-/* Disabled buttons are placeholders for pages you will build later. */
-.navList button:disabled {
-    color: #8e879c;
-    cursor: default;
+.sidebar ul {
+    margin-top: 38px;
+
 }
 
-a:focus-visible,
-button:focus-visible {
-    outline: 2px solid #c19cf4;
-    outline-offset: 3px;
+
+.sidebar ul li {
+    list-style: none;
+    height: 50px;
+    width: 100%;
+    position: relative;
+    margin: 0 5px;
+    line-height: 50px;
+    border-radius: 12px;
+
 }
 
-/* SOCIAL LINKS: auto pushes this part towards the bottom. */
-.sidebar-bottom {
-    margin-top: auto;
-    padding-top: 50px;
+.sidebar ul {
+    margin-top: 48px;
+
 }
 
-.sidebar-text h2 {
-    margin-bottom: 14px;
-    font-size: 23px;
-    color: #c7b7d8;
-}
-
-.sidebar-text p {
-    color: #9890a7;
+.sidebar ul li input {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    border-radius: 12px;
+    outline: none;
+    border: none;
+    background: #1d1b31;
+    padding-left: 50px;
     font-size: 14px;
-    line-height: 1.7;
+    color: #CBC6B9;
+
 }
 
+.sidebar ul li .bx-search {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 50px;
+    min-width: 50px;
+    line-height: 50px;
+    text-align: center;
+    z-index: 99;
+    color: #CBC6B9;
+    font-size: 22px;
+
+}
+
+/* SIDEBAR MENU FONT: change this font-family to change the menu text and search text. */
+.sidebar ul li a,
+.sidebar ul li a .links_name,
+.sidebar ul li input,
+.sidebar ul li {
+    font-family: "Cherry Bomb One", system-ui;
+
+}
+
+.sidebar ul li a {
+    color: #CBC6B9;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: all 0.4s ease;
+
+}
+
+/*hover colour effect*/
+.sidebar ul li a:hover {
+    background: #A300A0;
+    color: #3D003C;
+    border-radius: 20px;
+
+}
+
+.sidebar ul li a i {
+    height: 50px;
+    min-width: 50px;
+    border-radius: 12px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 12px;
+
+}
+
+
+
+
+
+
+
+/* SOCIAL BOXES: style the four image boxes shown below the sidebar menu. */
 .social-boxes {
     display: flex;
-    gap: 8px;
-    margin-top: 24px;
+    flex-direction: row;
+    gap: 6px;
+    margin-top: 190px;
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0%);
+
 }
 
 .social-box {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 38px;
-    height: 38px;
-    background-color: #25202e;
-    border: 1px solid #604575;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    background: #1d1b31;
+    border: 2px solid #B800B5;
     border-radius: 8px;
-    color: #c19cf4;
-    font-size: 22px;
+    overflow: hidden;
+    color: #CBC6B9;
+    font-family: "Cherry Bomb One", system-ui;
+    font-size: 18px;
     text-decoration: none;
 }
 
 .social-box:hover {
-    background-color: #40304f;
+    background: #A300A0;
+
 }
 
-/* PAGE: leave enough space for the sidebar. */
-.home_content {
-    margin-left: 240px;
-    min-height: 100vh;
-    transition: margin-left 0.3s;
-}
-
-/* The ~ finds home_content after the sidebar. */
-.sidebar.active~.home_content {
-    margin-left: 78px;
-}
-
-.top-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 80px;
-    padding: 20px 35px;
-    border-bottom: 1px solid #34303f;
-    color: #b4a9c3;
-    font-size: 14px;
-}
-
-.top-bar span {
-    margin-left: 15px;
-    color: #f1eef8;
-}
-
-.page-content {
-    padding: 40px 35px;
-}
-
-.small-title {
-    color: #c19cf4;
-    font-size: 12px;
-    letter-spacing: 2px;
-    line-height: 1.8;
-}
-
-h1 {
-    margin-top: 20px;
-    margin-bottom: 15px;
-    font-size: 40px;
-}
-
-h1 span,
-.banner-text h2 span {
-    color: #c19cf4;
-}
-
-.intro-text {
-    color: #b4a9c3;
-    line-height: 1.8;
-}
-
-/* BANNER: relative lets us position the images inside this box. */
-.character-banner {
-    position: relative;
-    min-height: 350px;
-    margin-top: 35px;
-    border: 1px solid #604575;
-    border-radius: 14px;
-    background: linear-gradient(110deg, #241c2f, #3c2d47);
-    overflow: hidden;
-}
-
-/* z-index puts the text in front of the images. */
-.banner-text {
-    position: relative;
-    z-index: 4;
-    width: 50%;
-    padding: 35px;
-}
-
-.banner-text h2 {
-    margin-top: 25px;
-    margin-bottom: 18px;
-    font-size: 46px;
-    line-height: 1.1;
-}
-
-.banner-text p {
-    color: #cbb9da;
-    line-height: 1.8;
-}
-
-/* CHARACTERS: these images do not rotate or change. */
-.banner-characters {
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 65%;
-    height: 100%;
-}
-
-.banner-characters img {
-    position: absolute;
-    width: 66%;
-    height: auto;
-}
-
-.character-left {
-    top: 60px;
-    left: -7%;
-    z-index: 1;
-}
-
-.banner-characters .character-middle {
-    top: 12px;
-    left: 14%;
-    width: 70%;
-    z-index: 3;
-}
-
-.character-right {
-    top: 70px;
-    right: -15%;
-    z-index: 2;
-}
-
-/* SMALL SCREENS: put the images below the text. */
-@media (max-width: 1000px) {
-    .banner-text {
-        width: 100%;
-    }
-
-    .banner-characters {
-        position: relative;
-        width: 100%;
-        max-width: 600px;
-        height: 320px;
-        margin: 0 auto;
-    }
-}
-
-@media (max-width: 600px) {
-
-    /* The open menu covers the page instead of squeezing it. */
-    .home_content {
-        margin-left: 78px;
-    }
-
-    .top-bar {
-        padding: 20px 15px;
-        font-size: 12px;
-    }
-
-    .top-bar-text {
-        display: none;
-    }
-
-    .page-content {
-        padding: 25px 15px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    .banner-text {
-        padding: 20px 15px;
-    }
-
-    .banner-text h2 {
-        font-size: 29px;
-    }
-
-    .banner-text p {
-        font-size: 13px;
-    }
-
-    .banner-text .small-title {
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-
-    .banner-characters {
-        height: 240px;
-    }
-}
-
-/* Respect the browser setting for less movement. */
-@media (prefers-reduced-motion: reduce) {
-
-    .sidebar,
-    .home_content {
-        transition: none;
-    }
-}
