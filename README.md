@@ -42,6 +42,7 @@ I'm building this website so readers can get to know the characters and see how 
 | **Accounts and Fan Cards** | Create an account to make cards for your own characters, share them on the fan page, and browse characters made by other fans. |
 | **Donations** | Support the project through an optional donation link. |
 | **Social Links** | Find my social profiles and follow updates about Hyper World. |
+| **Special page with story** | there will be a page where you can read the full story. |
 
 ## Development
 
