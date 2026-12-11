@@ -301,6 +301,71 @@ h1 span,
     z-index: 2;
 }
 
+.gallery {
+    position: relative;
+    min-height: 650px;
+    margin-top: 35px;
+    border: 1px solid #604575;
+    border-radius: 14px;
+    background: linear-gradient(110deg, #241c2f, #3c2d47);
+    overflow: hidden;
+    width: 90%;
+    left: 8%;
+}
+
+.gallery-title {
+    position: relative;
+    z-index: 4;
+    width: 50%;
+    padding: 35px;
+}
+
+.gallery-title h1 {
+    margin-top: 25px;
+    margin-bottom: 18px;
+    font-size: 25px;
+    line-height: 1.1;
+}
+
+.gallery-subTitle {
+    position: relative;
+    z-index: 4;
+    width: 100%;
+    font-size: 15px;
+    left: 1%;
+    bottom: 5px;
+}
+
+.search-bar {
+    position: absolute;
+    top: 70px;
+    right: 35px;
+    z-index: 4;
+
+    width: 35%;
+    padding: 0;
+
+    display: flex;
+    gap: 8px;
+}
+
+.search-bar input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+
+    background-color: #19191f;
+    border: 1px solid #604575;
+    border-radius: 8px;
+    color: white;
+}
+
+
+
+
+
+
+
 /* SMALL SCREENS: put the images below the text. */
 @media (max-width: 1000px) {
     .banner-text {

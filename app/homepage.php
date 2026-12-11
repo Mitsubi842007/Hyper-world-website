@@ -102,6 +102,21 @@
         </main>
     </div>
     <!--here comes the gallery checkpoint-->
+    <div class="gallery">
+        <div class="gallery-title">
+            <h1>Gallery</h1>
+
+            <div class="gallery-subTitle">
+                <h2>All characters are shown here!</h2>
+            </div>
+        </div>
+
+        
+        <form class="search-bar" role="search">
+            <input type="search" id="searchInput" placeholder="Search..." aria-label="Search">
+            <button type="submit">Search</button>
+        </form>
+    </div>
     <!--every row will have four things to show-->
     <!--here comes the all characters checkpoint-->
     <!-- this javascript loads before the html/css is fully loaded -->
