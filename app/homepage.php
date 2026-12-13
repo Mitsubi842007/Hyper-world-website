@@ -110,15 +110,46 @@
                 <h2>All characters are shown here!</h2>
             </div>
         </div>
-
-        
         <form class="search-bar" role="search">
-            <input type="search" id="searchInput" placeholder="Search..." aria-label="Search">
             <button type="submit">Search</button>
+            <input type="search" id="searchInput" placeholder="Search..." aria-label="Search">
         </form>
+        <div class="filter-characters">
+            <select id="character" name="character-list">
+                <option value="name">All characters shown</option>
+                <option value="test1">test1</option>
+                <option value="test2">test2</option>
+                <option value="test3">test3</option>
+            </select>
+        </div>
+        <div class="filter-category">
+            <select id="character" name="character-list">
+                <option value="name">All category shown</option>
+                <option value="test1">test1</option>
+                <option value="test2">test2</option>
+                <option value="test3">test3</option>
+            </select>
+        </div>
+        <div class="filter-teams">
+            <select id="character" name="character-list">
+                <option value="name">All teams shown</option>
+                <option value="test1">test1</option>
+                <option value="test2">test2</option>
+                <option value="test3">test3</option>
+            </select>
+        </div>
+        <div class="add-new-character">
+            <button type="button" aria-label="Add new character">
+                <i class="bx bx-plus" aria-hidden="true"></i>
+                <span class="links_name">Add Character</span>
+            </button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+            <!--here comes the characters in the gallery-->
+        </div>
+
+
     </div>
-    <!--every row will have four things to show-->
-    <!--here comes the all characters checkpoint-->
     <!-- this javascript loads before the html/css is fully loaded -->
     <script src="javascript.js"></script>
 </body>

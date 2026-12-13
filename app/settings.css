@@ -338,31 +338,108 @@ h1 span,
 
 .search-bar {
     position: absolute;
-    top: 70px;
-    right: 35px;
+    left: 3%;
     z-index: 4;
 
     width: 35%;
     padding: 0;
 
     display: flex;
-    gap: 8px;
+    gap: 4px;
 }
 
 .search-bar input {
     width: 100%;
     min-width: 0;
     padding: 12px;
-
     background-color: #19191f;
     border: 1px solid #604575;
     border-radius: 8px;
     color: white;
 }
 
+.search-bar button {
+    padding: 12px 20px;
+    background-color: #604575;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
 
+.filter-characters {
+    position: absolute;
+    right: 45.5%;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
 
+.filter-characters select {
+    padding: 10px 12px;
+    background-color: #19191f;
+    border: 1px solid #604575;
+    border-radius: 8px;
+    color: #f1eef8;
+    font-size: 14px;
+}
 
+.filter-category {
+    position: absolute;
+    right: 30%;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+}
+
+.filter-category select {
+    padding: 10px 12px;
+    background-color: #19191f;
+    border: 1px solid #604575;
+    border-radius: 8px;
+    color: #f1eef8;
+    font-size: 14px;
+}
+
+.filter-teams {
+    position: absolute;
+    right: 16%;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+}
+
+.filter-teams select {
+    padding: 10px 12px;
+    background-color: #19191f;
+    border: 1px solid #604575;
+    border-radius: 8px;
+    color: #f1eef8;
+    font-size: 14px;
+}
+
+.add-new-character {
+    position: absolute;
+    right: 3%;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.add-new-character button {
+    padding: 10px 12px;
+    background-color: #604575;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
 
 
 
