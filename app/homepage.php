@@ -87,7 +87,7 @@
             <section class="character-banner" aria-labelledby="banner-title">
                 <div class="banner-text">
                     <p class="small-title">HYPER WORLD COLLECTION</p>
-                    <h2 id="banner-title">character<br>banner.</span></h2>
+                    <h2 id="banner-title">character<br>banner.</h2>
                     <p>each character.<br>lays a new story to tell.</p>
                 </div>
                 <!--here comes the characters on the banner also known as the Top checkpoint-->
@@ -100,55 +100,52 @@
                 </div>
             </section>
         </main>
-    </div>
-    <!--here comes the gallery checkpoint-->
-    <div class="gallery">
-        <div class="gallery-title">
-            <h1>Gallery</h1>
 
-            <div class="gallery-subTitle">
+        <!-- Gallery -->
+        <section class="gallery">
+            <div class="gallery-title">
+                <h1>Gallery</h1>
                 <h2>All characters are shown here!</h2>
             </div>
-        </div>
-        <form class="search-bar" role="search">
-            <button type="submit">Search</button>
-            <input type="search" id="searchInput" placeholder="Search..." aria-label="Search">
-        </form>
-        <div class="filter-characters">
-            <select id="character" name="character-list">
-                <option value="name">All characters shown</option>
-                <option value="test1">test1</option>
-                <option value="test2">test2</option>
-                <option value="test3">test3</option>
-            </select>
-        </div>
-        <div class="filter-category">
-            <select id="character" name="character-list">
-                <option value="name">All category shown</option>
-                <option value="test1">test1</option>
-                <option value="test2">test2</option>
-                <option value="test3">test3</option>
-            </select>
-        </div>
-        <div class="filter-teams">
-            <select id="character" name="character-list">
-                <option value="name">All teams shown</option>
-                <option value="test1">test1</option>
-                <option value="test2">test2</option>
-                <option value="test3">test3</option>
-            </select>
-        </div>
-        <div class="add-new-character">
-            <button type="button" aria-label="Add new character">
-                <i class="bx bx-plus" aria-hidden="true"></i>
-                <span class="links_name">Add Character</span>
-            </button>
-        </div>
-        <div class="gallery-grid" id="galleryGrid">
-            <!--here comes the characters in the gallery-->
-        </div>
-
-
+            <!-- filter options -->
+            <div class="gallery-controls">
+                <div class="search-bar" role="search">
+                    <input type="search" id="searchInput" placeholder="Search..." aria-label="Search">
+                    <button type="button">Search</button>
+                </div>
+                <!-- filter character -->
+                <select id="character" name="character-list" aria-label="Character">
+                    <option value="all">All characters</option>
+                    <option value="mitsubi">Mitsubi</option>
+                </select>
+                <!-- filter category -->
+                <select id="category" name="category-list" aria-label="Category">
+                    <option value="all">All categories</option>
+                    <option value="clothes">Clothes</option>
+                </select>
+                <!-- filter teams -->
+                <select id="team" name="team-list" aria-label="Team">
+                    <option value="all">All teams</option>
+                    <option value="hyper">Hyper World</option>
+                </select>
+                <!-- add character -->
+                <button class="add-character" type="button">
+                    <i class="bx bx-plus" aria-hidden="true"></i>
+                    Add Character
+                </button>
+            </div>
+            <!-- the cards from the characters -->
+            <!-- a row shows 4 characters   -->
+            <div class="gallery-grid" id="galleryGrid">
+                <article class="character-card">
+                    <img class="card-image" src="afbeeldingen/placeholder.jpg" alt="placeholder image">
+                    <div class="card-info">
+                        <h3>name</h3>
+                        <p>outfit / form name</p>
+                    </div>
+                </article>
+            </div>
+        </section>
     </div>
     <!-- this javascript loads before the html/css is fully loaded -->
     <script src="javascript.js"></script>
