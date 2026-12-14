@@ -1,3 +1,6 @@
+<?php
+include 'database.php';
+?>
 <!DOCTYPE html>
 <html lang="nl">
 
@@ -12,6 +15,9 @@
 </head>
 
 <body>
+    <?php
+    echo "Database connected!";
+    ?>
     <!-- SIDEBAR: active means the sidebar starts closed. -->
     <div class="sidebar active" id="sidebar">
         <button id="btn" type="button" aria-label="Toggle menu">
@@ -132,62 +138,11 @@
             <div class="gallery-grid" id="galleryGrid">
                 <button class="character-card" commandfor="mitsubi" command="show-modal">
                     <img class="card-image" src="afbeeldingen/placeholder.jpg" alt="">
-                    <span class="card-name">Mitsubi / Stephanie Azumi</span>
-                    <span class="card-outfit">Street clothes</span>
-                </button>
-                <button class="character-card" commandfor="darkzhen" command="show-modal">
-                    <img class="card-image" src="afbeeldingen/placeholder.jpg" alt="">
-                    <span class="card-name">Darkzhen</span>
-                    <span class="card-outfit">Original armor</span>
+                    <span class="card-name">test name</span>
+                    <span class="card-outfit">test outfit</span>
                 </button>
             </div>
-            <dialog class="character-modal" id="mitsubi" closedby="any" aria-label="Mitsubi">
-                <form method="dialog">
-                    <button class="close-card" aria-label="Close">&times;</button>
-                </form>
-                <img class="modal-image" src="afbeeldingen/placeholder.jpg" alt="Mitsubi">
-                <h2>Mitsubi / Stephanie Azumi</h2>
-                <div class="modal-info">
-                    <p>Outfit / Form</p>
-                    <span>Street clothes</span>
-                    <p>Team</p>
-                    <span>Not filled in</span>
-                    <p>Status</p>
-                    <span>Not filled in</span>
-                    <p>From name</p>
-                    <span>Not filled in</span>
-                    <p>Card number</p>
-                    <span>Not filled in</span>
-                </div>
-                <div class="modal-bio">
-                    <h3>BIO</h3>
-                    <p>Here comes the biography of Mitsubi.</p>
-                </div>
-            </dialog>
-            <dialog class="character-modal" id="darkzhen" closedby="any" aria-label="Darkzhen">
-                <form method="dialog">
-                    <button class="close-card" aria-label="Close">&times;</button>
-                </form>
-                <img class="modal-image" src="afbeeldingen/placeholder.jpg" alt="Darkzhen">
-                <h2>Darkzhen</h2>
-                <div class="modal-info">
-                    <p>Outfit / Form</p>
-                    <span>Original armor</span>
-                    <p>Team</p>
-                    <span>Not filled in</span>
-                    <p>Status</p>
-                    <span>Not filled in</span>
-                    <p>From name</p>
-                    <span>Not filled in</span>
-                    <p>Card number</p>
-                    <span>Not filled in</span>
-                </div>
-                <div class="modal-bio">
-                    <h3>BIO</h3>
-                    <p>Here comes the biography of Darkzhen.</p>
-                </div>
-            </dialog>
-        </section>
+
     </div>
     <!-- this javascript loads before the html/css is fully loaded -->
     <script src="javascript.js"></script>
