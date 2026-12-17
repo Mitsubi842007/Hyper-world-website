@@ -507,24 +507,10 @@ h1 span {
         gap: 15px;
         margin-top: 25px;
         padding: 0 15px 20px;
-    }
+    }b
 
     .card-image {
         height: 220px;
-    }
-
-    .character-modal {
-        width: 90%;
-        padding: 15px;
-    }
-
-    .modal-image {
-        height: 200px;
-    }
-
-    .modal-info p,
-    .modal-info span {
-        font-size: 14px;
     }
 }
 
