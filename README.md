@@ -61,8 +61,19 @@ The website is in active development. I'm currently working on the character gal
 If you'd like to help with the website, feel free to reach out.
 
 ## Story and Artwork Policy
+© 2026 Mitsubi. All Rights Reserved.
 
-You're welcome to share a link to this repository. Please ask me before reposting, adapting, or reusing Hyper World's story text, illustrations, or character designs.
+All original works created by Mitsubi for Hyper World are protected by copyright, including but not limited to stories, chapters, characters, character designs, illustrations, outfits, transformations, lore, worldbuilding, graphics, website designs, source code and documentation.
+
+Unauthorized copying, reproduction, redistribution, modification, adaptation, republication or commercial use of these works is prohibited without prior written permission from the creator.
+
+Claiming ownership of my original work is strictly prohibited. Giving credit does not replace permission.
+
+Sharing links to the official project is welcome. Viewing and forking this repository remain permitted under GitHub's Terms of Service.
+
+This notice does not restrict uses permitted by applicable law or existing licenses. Third-party creators retain their respective rights.
+
+Created, written, illustrated and developed by Mitsubi.
 
 ---
 
