@@ -29,19 +29,26 @@ body {
     transition: width 0.3s;
 }
 
-/* Just like your old code: active means the sidebar is closed. */
-.sidebar.active {
+/* Closed when the hamburger details element has no open attribute. */
+.sidebar:not(:has(.menu-toggle[open])) {
     width: 78px;
 }
 
-.sidebar.active .logo-content,
-.sidebar.active .links_name,
-.sidebar.active .sidebar-bottom {
+.sidebar:not(:has(.menu-toggle[open])) .logo-content,
+.sidebar:not(:has(.menu-toggle[open])) .links_name,
+.sidebar:not(:has(.menu-toggle[open])) .sidebar-bottom {
     display: none;
 }
 
-/* Menu button: using a button also lets you open it with the keyboard. */
+/* Centre the hamburger and hide the default triangle. */
+#btn::-webkit-details-marker {
+    display: none;
+}
+
 #btn {
+    display: grid;
+    place-items: center;
+    list-style: none;
     position: absolute;
     top: 20px;
     right: 14px;
@@ -82,17 +89,24 @@ body {
     letter-spacing: 2px;
 }
 
+/* Smooth scrolling between sections */
+html {
+    scroll-behavior: smooth;
+}
+
 /* MENU LINKS */
-/* you can put gaps if you want to change the distance from each button links. */
 .navList {
     display: flex;
     flex-direction: column;
+    /* Places links underneath each other */
     gap: 15px;
+    /* Space between links */
     margin-top: 45px;
     list-style: none;
 }
 
-.sidebar.active .navList {
+/* Menu position when closed */
+.sidebar:not(:has(.menu-toggle[open])) .navList {
     margin-top: 90px;
 }
 
@@ -100,6 +114,7 @@ body {
     margin-bottom: 10px;
 }
 
+/* Menu button design */
 .navList a,
 .navList button {
     display: flex;
@@ -115,24 +130,28 @@ body {
     text-align: left;
 }
 
+/* Menu icons */
 .navList i {
     min-width: 48px;
     font-size: 22px;
     text-align: center;
 }
 
-.navList .selected,
-.navList a:hover {
+/* Selected and hovered menu links */
+.navList a:hover,
+.navList a:focus-visible {
     background-color: #34283f;
     color: #e1c7ff;
 }
 
-/* Disabled buttons are placeholders for pages you will build later. */
+/* Disabled buttons */
 .navList button:disabled {
     color: #8e879c;
     cursor: default;
 }
 
+/* Keyboard navigation */
+#btn:focus-visible,
 a:focus-visible,
 button:focus-visible {
     outline: 2px solid #c19cf4;
@@ -188,7 +207,7 @@ button:focus-visible {
 }
 
 /* The ~ finds home_content after the sidebar. */
-.sidebar.active~.home_content {
+.sidebar:not(:has(.menu-toggle[open]))~.home_content {
     margin-left: 78px;
 }
 
@@ -208,7 +227,7 @@ button:focus-visible {
 }
 
 .page-content {
-    padding: 20px 35px;
+    padding: 30px 35px;
 }
 
 .small-title {
@@ -299,20 +318,39 @@ h1 span {
 .button-links {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 10px;
+    margin-top: 20px;
+    bottom: 50%;
+}
+
+.button-links a {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .button-background {
     background: #604575;
-    width: 47%;
+    width: 60%;
     height: 50px;
     padding: 0 16px;
     border-radius: 6px;
     border: none;
     color: white;
+
     font-size: 15px;
     cursor: pointer;
     transition: background 0.2s;
+}
+
+.button-background a {
+    text-decoration: none;
+    display: flex;
+    bottom: 50%;
+
+
 }
 
 .button-background:hover {
@@ -449,8 +487,6 @@ h1 span {
 
 
 
-
-
 /*responsive code*/
 @media (max-width: 1000px) {
 
@@ -462,7 +498,7 @@ h1 span {
         position: relative;
         width: 100%;
         max-width: 600px;
-        height: 320px;
+        height: 300px;
         margin: 0 auto;
     }
 
