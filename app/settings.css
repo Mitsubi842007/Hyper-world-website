@@ -296,6 +296,33 @@ h1 span {
     z-index: 2;
 }
 
+.button-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.button-background {
+    background: #604575;
+    width: 47%;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.button-background:hover {
+    background: #765991;
+}
+
+.space-between {
+    flex: 1;
+    height: 60px;
+}
 
 /*--- GALLERY FOR CHARACTERS ---*/
 .gallery {
@@ -507,9 +534,9 @@ h1 span {
         gap: 15px;
         margin-top: 25px;
         padding: 0 15px 20px;
-    }b
+    }
 
-    .card-image {
+    b .card-image {
         height: 220px;
     }
 }

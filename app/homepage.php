@@ -98,6 +98,14 @@ include 'database.php';
                 </div>
             </section>
         </main>
+        <div class="button-links">
+            <button class="button-background" type="button" onclick="window.location.href='homepage.php';">READ
+                CHAPTERS</button>
+            <button class="button-background" type="button"
+                onclick="window.location.href='homepage.php';">INFORMATION</button>
+        </div>
+        <div class="space-between">
+        </div>
         <!-- Gallery -->
         <section class="gallery" id="gallery">
             <div class="gallery-title">
