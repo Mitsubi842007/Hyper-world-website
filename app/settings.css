@@ -195,7 +195,7 @@ button:focus-visible {
 .top-bar {
     display: flex;
     align-items: center;
-    min-height: 80px;
+    height: 15px;
     padding: 20px 35px;
     border-bottom: 1px solid #34303f;
     color: #b4a9c3;
@@ -208,14 +208,14 @@ button:focus-visible {
 }
 
 .page-content {
-    padding: 40px 35px;
+    padding: 20px 35px;
 }
 
 .small-title {
     color: #c19cf4;
-    font-size: 12px;
-    letter-spacing: 2px;
-    line-height: 1.8;
+    font-size: 14px;
+    letter-spacing: 2.2px;
+    line-height: 1.0;
 }
 
 h1 {
@@ -305,12 +305,12 @@ h1 span {
 .button-background {
     background: #604575;
     width: 47%;
-    height: 40px;
+    height: 50px;
     padding: 0 16px;
     border-radius: 6px;
     border: none;
     color: white;
-    font-size: 14px;
+    font-size: 15px;
     cursor: pointer;
     transition: background 0.2s;
 }

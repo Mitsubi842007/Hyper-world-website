@@ -43,12 +43,6 @@ include 'database.php';
                     <span class="links_name">Gallery</span>
                 </a>
             </li>
-            <li>
-                <button type="button" disabled>
-                    <i class="bx bx-group"></i>
-                    <span class="links_name">Characters</span>
-                </button>
-            </li>
         </ul>
         <!-- my social media links. -->
         <div class="sidebar-bottom">
@@ -100,9 +94,9 @@ include 'database.php';
         </main>
         <div class="button-links">
             <button class="button-background" type="button" onclick="window.location.href='homepage.php';">READ
-                CHAPTERS</button>
+                CHAPTERS <i class='bx bx-right-arrow-alt' ></i></button>
             <button class="button-background" type="button"
-                onclick="window.location.href='homepage.php';">INFORMATION</button>
+                onclick="window.location.href='homepage.php';">INFORMATION <i class='bx bx-right-arrow-alt' ></i></button>
         </div>
         <div class="space-between">
         </div>
